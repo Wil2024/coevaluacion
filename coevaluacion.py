@@ -9,10 +9,10 @@ SHEETDB_API_URL = "https://sheetdb.io/api/v1/vehoumph81svs"
 CLAVE_DOCENTE = "docentejwts123"
 
 equipos_estudiantes = {
-    "Equipo 1": ["Aldana Gamboa, Oscar Eduardo", "Castañeda Villanueva, Diana Leticia", "Macedo Cayo, Roni Clinton", "More Castillo, Dora Elizabeth Margarita", "Quispe Llempen, Victor Hugo"],
-    "Equipo 2": ["Delgado Luna, Luis Alberto", "Flores Trujillo, Banesa Mariluz", "Guevara Burga, Rosmel Gleder", "Palomino Arroyo, Jean Pierre Elias", "Pariona Sulca, Jhon Wilmer"],
-    "Equipo 3": ["Fernández Pérez, Iván", "Flores Cusacani, Félix Misael", "Misayauri Castro, Bady Richard", "Padilla Cortez, Luis Guillermo", "Rojas Bardales, Roxana Josseth"],
-    "Equipo 4": ["Aranda Retamozo, Walter Alonso Bryan", "Chacaliaza Valenzuela, José Martin", "Chamorro Pacheco, Doris Lizeth", "Pinedo Satalaya, Jeoffrey Gabriel"]
+    "Equipo 1": ["Soria Villanueva, Giancarlo Pierre", "Sotomayor Cabanillas, Sergio Arturo", "Villasante Meza, Andrea", "Zapata Muñoz, Fredy Arturo", "Fernandez Rodriguez, Kevin"],
+    "Equipo 2": ["Ayquipa Torres, Uberth", "Bazan Laureano, Hemerson", "Guzmán Mallqui, Roxana Noelia", "Vega Rojas, Kimberly Michelle"],
+    "Equipo 3": ["Castro Lozano, Christian", "Torres Rivas Plata, Tulio Alonso", "Escalante Correa, Luis Fernando Augusto", "Poma Ruiz, Gabriela Alessandra"],
+    "Equipo 4": ["Luque Patiño, César Alonso", "Mejía Oré, Neil Vladimir", "Pareja Bautista, José Josimar", "Rafaele Miranda, Kevin Guido","Pari Landa, Wilton Henry"]
 }
 
 # --- FUNCIONES DE API ---
