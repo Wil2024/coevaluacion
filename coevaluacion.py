@@ -9,10 +9,10 @@ SHEETDB_API_URL = "https://sheetdb.io/api/v1/vehoumph81svs"
 CLAVE_DOCENTE = "docentejwts123"
 
 equipos_estudiantes = {
-    "Equipo 1": ["Soria Villanueva, Giancarlo Pierre", "Sotomayor Cabanillas, Sergio Arturo", "Villasante Meza, Andrea", "Zapata Muñoz, Fredy Arturo", "Fernandez Rodriguez, Kevin"],
-    "Equipo 2": ["Ayquipa Torres, Uberth", "Bazan Laureano, Hemerson", "Guzmán Mallqui, Roxana Noelia", "Vega Rojas, Kimberly Michelle"],
+    "Equipo 1": ["Arana Porlles, Daniel Angel", "Blanco Ramos, Christopher Ruben", "Obregon Figueres, Elizabeth", "Rengifo Perez, Juan Luis", "Torres Chung, Fabiola Alejandra", "Chirinos Orta, Maria Joselys"],
+    "Equipo 2": ["Abarca Santos, Lidia Felicia Aracely", "Castillo Mostacero, Fernando", "Ccaccya Castro, Manuela", "Sanchez Levano, Eda Rocio"],
     "Equipo 3": ["Castro Lozano, Christian", "Torres Rivas Plata, Tulio Alonso", "Escalante Correa, Luis Fernando Augusto", "Poma Ruiz, Gabriela Alessandra"],
-    "Equipo 4": ["Luque Patiño, César Alonso", "Mejía Oré, Neil Vladimir", "Pareja Bautista, José Josimar", "Rafaele Miranda, Kevin Guido","Pari Landa, Wilton Henry"]
+    "Equipo 4": ["Sanchez Urbano, Elisa Elvira ", "Campos Siccha, Gerardo Jimmy", "Pinedo Ruiz Caro , Sergio Rafael "]
 }
 
 # --- FUNCIONES DE API ---
