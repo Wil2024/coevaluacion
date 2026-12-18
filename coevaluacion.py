@@ -11,7 +11,7 @@ CLAVE_DOCENTE = "docentejwts123"
 equipos_estudiantes = {
     "Equipo 1": ["Arana Porlles, Daniel Angel", "Blanco Ramos, Christopher Ruben", "Obregon Figueres, Elizabeth", "Rengifo Perez, Juan Luis", "Torres Chung, Fabiola Alejandra", "Chirinos Orta, Maria Joselys"],
     "Equipo 2": ["Abarca Santos, Lidia Felicia Aracely", "Castillo Mostacero, Fernando", "Ccaccya Castro, Manuela", "Sanchez Levano, Eda Rocio"],
-    "Equipo 4": ["Sanchez Urbano, Elisa Elvira ", "Campos Siccha, Gerardo Jimmy", "Pinedo Ruiz Caro , Sergio Rafael"]
+    "Equipo 3": ["Sanchez Urbano, Elisa Elvira ", "Campos Siccha, Gerardo Jimmy", "Pinedo Ruiz Caro , Sergio Rafael"]
 }
 
 # --- FUNCIONES DE API ---
