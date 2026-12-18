@@ -12,7 +12,7 @@ equipos_estudiantes = {
     "Equipo 1": ["Arana Porlles, Daniel Angel", "Blanco Ramos, Christopher Ruben", "Obregon Figueres, Elizabeth", "Rengifo Perez, Juan Luis", "Torres Chung, Fabiola Alejandra", "Chirinos Orta, Maria Joselys"],
     "Equipo 2": ["Abarca Santos, Lidia Felicia Aracely", "Castillo Mostacero, Fernando", "Ccaccya Castro, Manuela", "Sanchez Levano, Eda Rocio"],
     "Equipo 3": ["Castro Lozano, Christian", "Torres Rivas Plata, Tulio Alonso", "Escalante Correa, Luis Fernando Augusto", "Poma Ruiz, Gabriela Alessandra"],
-    "Equipo 4": ["Sanchez Urbano, Elisa Elvira ", "Campos Siccha, Gerardo Jimmy", "Pinedo Ruiz Caro , Sergio Rafael "]
+    "Equipo 4": ["Sanchez Urbano, Elisa Elvira ", "Campos Siccha, Gerardo Jimmy", "Pinedo Ruiz Caro , Sergio Rafael"]
 }
 
 # --- FUNCIONES DE API ---
